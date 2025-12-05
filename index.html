@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sip and Catch Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="web">Catch beans, not feelings</div>
+    
+
+    <nav class="navbar">
+
+  <!-- hidden checkbox -->
+  <input type="checkbox" id="menu-toggle">
+
+  <!-- hamburger icon -->
+  <label for="menu-toggle" class="menu-icon">☰</label>
+
+  <!-- menu items -->
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#instructions">Intructions</a></li>
+    <li><a href="#game">Game</a></li>
+  </ul>
+
+</nav>
+
+  </header>
+<!-- home section-->
+  <section id="home" class="home">
+    <div class="home-content">
+      <h1>Welcome Catch n' Sync Game</h1>
+      <p>"Every Bean counts just like every move, speed up, stay sharp, sip strong."</p>
+      <a href="#about" class="btn">Learn More</a>
+    </div>
+  </section>
+
+  <!-- about section -->
+  <section id="about" class="about">
+    <h2>About</h2>
+    <div class="about-container">
+      
+      <p>Step into our cozy café-themed coffee-catching game, where every cup you collect serves up a perfect blend of fun and focus—boosting your reflexes, sharpening hand-eye coordination, and giving your mind an energizing mental workout as you play.</p>
+    </div>
+  </section>
+
+  <!-- Instructions section -->
+  <section id="instructions" class="instructions">
+    <h2>Instructions</h2>
+    <div class="instructions-container">
+      <div class="instructions-item"></div>
+      <p>The game is very simple you just need to relax, focus up and catch the falling pastries. If you miss to catch 5 you lose, but if you straight catch 5 the game will gradually add more speed to the falling pastries making the game harder.</p>
+    </div>
+  </section>
+
+  
+  <!-- Game section -->
+  <section id="game" class="game">
+
+    <div id="gameArea">
+
+      <div id="startScreen">
+      <h1>Catch The Pastries!</h1>
+      <button id="playBtn">PLAY</button>
+    </div>
+      
+      <div id="cup"></div>
+      <div id="bean"></div>
+       
+        <p>Score: <span id="score">0</span></p>
+        <p>Misses: <span id="misses">0</span></p>
+
+        <h2 id="gameOver" style="display:none; color:red; text-align:center;">GAME OVER.</h2>
+        <button id="restartBtn" style="display:none;">Restart Game</button>
+   
+    </div>  
+    
+  </section>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

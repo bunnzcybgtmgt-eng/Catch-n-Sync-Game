@@ -1,0 +1,418 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Courier New', Courier, monospace;
+  background: #E39959;
+  color: white;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+header {
+  text-align: left;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #9E7249;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 40px;
+}
+
+@media (max-width: 1440px) {
+  .grid {
+    background-color: black;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .tab{
+    color: black;
+
+  }
+  .home{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50vh;
+    text-align: center;
+    background: white;
+    padding: 20px;
+  }
+    .home-content h1 {
+      font-size: 60px;
+      margin-bottom: 20px;
+    }
+  
+    .home-content p {
+      font-size: 20px;
+      color: white;
+      max-width: 600px;
+      margin: 0 auto 30px;
+      line-height: 1.6;
+    }
+  }
+  
+.navbar {
+  background-color: #a37142; /* your brown color */
+  padding: 10px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-right: 100px;
+  color: white;
+  font-family: Arial;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+}
+
+/* Hide checkbox */
+#menu-toggle {
+  display: none;
+}
+
+/* Hamburger icon */
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: white;
+}
+
+/* ---------- MOBILE RESPONSIVE ---------- */
+
+@media (max-width: 768px) {
+
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    background-color: #a37142;
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  /* Show menu when checkbox is checked */
+  #menu-toggle:checked ~ .nav-links {
+    display: flex;
+  }
+}
+
+header .web {
+  text-align: start;
+  font-size: 25px;
+  font-weight: bold;
+  color: white
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+header nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+  color: #e50914;
+}
+
+.game {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+
+}
+
+header .btn {
+  background: #e50914;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+header .btn:hover {
+  background: #ff1a1a;
+}
+
+.home .btn {
+  background: #e50914;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.home .btn:hover {
+  background: #ff1a1a;
+}
+
+.game .btn {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  background: #e50914;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.3s ease;
+  margin-top: 40px;
+}
+
+.game .btn:hover {
+  background: #ff1a1a;
+}
+
+.game {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+  background: #E39959;
+}
+
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+  background: #E39959;
+  padding: 20px;
+}
+
+.home-content h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+.home-content p {
+  font-size: 20px;
+  color: white;
+  max-width: 600px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+
+}
+
+.about {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.instructions {
+  padding: 100px 20px;
+  text-align: center;
+
+}
+
+.about-container p {
+  font-size: 20px;
+}
+
+.instructions-container p {
+  font-size: 20px;
+}
+
+.about h2 {
+  color: red;
+  margin-bottom: 30px;
+}
+
+.instructions h2 {
+  color: red;
+  margin-bottom: 30px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  text-align: center;
+}
+
+.about-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.about-item {
+  padding: 20px;
+
+}
+
+.instructions-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.about-container img {
+  max-width: 450px;
+  border-radius: 10px;
+}
+
+.game h2 {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  text-align: center;
+  color: red;
+  margin-bottom: 50px;
+}
+
+#startScreen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  border-radius: 10px;
+}
+
+#startScreen h1 {
+  color: white;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+#playBtn {
+  padding: 15px 35px;
+  font-size: 25px;
+  border: none;
+  border-radius: 10px;
+  background: #ffcc00;
+  cursor: pointer;
+}
+
+#playBtn:hover {
+  background: #ffdd33;
+}
+
+#gameArea {
+  position: relative;
+  margin: 20px auto;
+  width: 350px;
+  height: 550px;
+  background: #fff4da;
+  border: 3px solid #8b5e34;
+  overflow: hidden;
+}
+
+#cup {
+  width: 60px;
+  height: 50px;
+  background-image: url("download.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: absolute;
+  bottom: 20px;
+  left: 120px;
+
+}
+
+#bean {
+  position: absolute;
+  top: -20px;
+  width: 20px;
+  height: 20px;
+  background: brown;
+  border-radius: 50%;
+}
+
+.game p {
+  display: flex;
+
+  color: black;
+}
+
+#gameOver {
+  display: none;
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 32px;
+  color: red;
+  font-weight: bold;
+  text-align: center;
+  z-index: 20;
+}
+
+#restartBtn {
+  display: none;
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 12px 30px;
+  background: #8b5a2b;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  z-index: 20;
+}
+
+#restartBtn:hover {
+  background: #a06d33;
+}
